@@ -1,181 +1,696 @@
 
 <!DOCTYPE html>
 <html lang="en">
-<head> <meta name="google-site-verification" content="9RQ_I_cS5P-pJQ76Di3SQiPpwaBO2BboP3Du1RZwKZU" />
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stroke Awareness — Ayaan Patel</title>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Google Search Console verification -->
+  <meta name="google-site-verification" content="9RQ_I_cS5P-pJQ76Di3SQiPpwaBO2BboP3Du1RZwKZU">
+
+  <!-- SEO -->
+  <title>NeuroChecklist | Stroke Awareness, Symptoms & BE-FAST Guide</title>
+  <meta name="description" content="Explore stroke awareness, warning signs, the BE-FAST method, stroke types, brain science, risk factors and prevention. An educational resource for understanding stroke.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Ayaan Patel">
+  <link rel="canonical" href="https://ayaankaa06-maker.github.io/neurochecklist/">
+
+  <!-- Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NeuroChecklist | Stroke Awareness">
+  <meta property="og:description" content="Learn the warning signs of stroke, understand BE-FAST, and explore stroke science and prevention.">
+  <meta property="og:url" content="https://ayaankaa06-maker.github.io/neurochecklist/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="NeuroChecklist | Stroke Awareness">
+  <meta name="twitter:description" content="An educational guide to stroke recognition and prevention.">
+
+  <meta name="theme-color" content="#0d2d6b">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "NeuroChecklist: Stroke Awareness",
+    "description": "An educational resource about stroke symptoms, BE-FAST recognition, stroke types, brain science and prevention.",
+    "url": "https://ayaankaa06-maker.github.io/neurochecklist/",
+    "inLanguage": "en-US",
+    "about": {
+      "@type": "MedicalCondition",
+      "name": "Stroke"
+    }
+  }
+  </script>
+
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     :root {
-      --navy: #0D2D6B;
-      --blue: #1A56B0;
-      --blue-mid: #3B82D4;
-      --sky: #A8CFEF;
-      --sky-light: #DBF0FF;
-      --white: #FFFFFF;
-      --gray-100: #F0F6FC;
-      --gray-200: #D6E6F5;
-      --gray-500: #4A6A8A;
-      --gray-800: #0A1A2E;
-      --max: 880px;
+      --navy: #0d2d6b;
+      --blue: #1a56b0;
+      --blue-mid: #3b82d4;
+      --sky: #a8cfef;
+      --sky-light: #e8f4ff;
+      --white: #ffffff;
+      --gray-100: #f0f6fc;
+      --gray-200: #d6e6f5;
+      --gray-500: #4a6a8a;
+      --gray-800: #0a1a2e;
+      --max: 920px;
     }
 
-    html { scroll-behavior: smooth; }
-    body { font-family: 'Inter', sans-serif; background: var(--white); color: var(--gray-800); line-height: 1.6; }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--white);
+      color: var(--gray-800);
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--blue);
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--blue-mid);
+      outline-offset: 4px;
+    }
 
     nav {
-      position: sticky; top: 0;
-      background: rgba(255,255,255,0.97);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,.97);
       backdrop-filter: blur(8px);
       border-bottom: 2px solid var(--sky);
-      z-index: 100; padding: 0 24px;
+      padding: 0 20px;
     }
+
     .nav-inner {
-      max-width: var(--max); margin: 0 auto;
-      display: flex; align-items: center; justify-content: space-between; height: 62px;
+      max-width: var(--max);
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 65px;
+      gap: 15px;
     }
-    .nav-logo { font-family: 'DM Serif Display', serif; font-size: 20px; color: var(--navy); text-decoration: none; }
-    .nav-logo span { color: var(--blue-mid); }
-    .nav-links { display: flex; gap: 24px; list-style: none; }
-    .nav-links a { text-decoration: none; font-size: 13px; font-weight: 500; color: var(--gray-500); transition: color 0.2s; }
-    .nav-links a:hover { color: var(--navy); }
+
+    .nav-logo {
+      font-family: 'DM Serif Display', serif;
+      font-size: 21px;
+      color: var(--navy);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .nav-logo span {
+      color: var(--blue-mid);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gray-500);
+    }
+
+    .nav-links a:hover {
+      color: var(--navy);
+    }
 
     .hero {
-      background: linear-gradient(150deg, var(--navy) 0%, var(--blue) 60%, var(--blue-mid) 100%);
-      padding: 88px 24px 80px; text-align: center; color: var(--white);
+      background: linear-gradient(150deg, var(--navy), var(--blue) 65%, var(--blue-mid));
+      padding: 90px 24px 75px;
+      text-align: center;
+      color: white;
     }
+
     .hero-eyebrow {
-      display: inline-block; background: rgba(255,255,255,0.15);
-      border: 1px solid rgba(255,255,255,0.3);
-      color: var(--white); font-size: 11px; font-weight: 700;
-      letter-spacing: 0.14em; text-transform: uppercase;
-      padding: 5px 16px; border-radius: 20px; margin-bottom: 22px;
+      display: inline-block;
+      background: rgba(255,255,255,.15);
+      border: 1px solid rgba(255,255,255,.3);
+      padding: 5px 16px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
     }
+
     .hero h1 {
       font-family: 'DM Serif Display', serif;
       font-size: clamp(36px, 6vw, 60px);
-      line-height: 1.1; max-width: 700px; margin: 0 auto 20px;
+      line-height: 1.12;
+      max-width: 750px;
+      margin: 0 auto 20px;
     }
-    .hero h1 span { color: var(--sky); }
-    .hero p { font-size: 17px; color: rgba(255,255,255,0.78); max-width: 520px; margin: 0 auto 44px; }
-    .hero-stat-row { display: flex; justify-content: center; gap: 48px; flex-wrap: wrap; }
-    .hero-stat-num { font-family: 'DM Serif Display', serif; font-size: 34px; color: var(--sky); display: block; }
-    .hero-stat-label { font-size: 12px; color: rgba(255,255,255,0.65); }
 
-    section { padding: 76px 24px; }
-    section.alt { background: var(--gray-100); }
-    .section-inner { max-width: var(--max); margin: 0 auto; }
-    .section-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--blue-mid); margin-bottom: 10px; }
-    .section-title { font-family: 'DM Serif Display', serif; font-size: clamp(26px, 4vw, 38px); margin-bottom: 14px; line-height: 1.15; color: var(--navy); }
-    .section-lead { font-size: 16px; color: var(--gray-500); max-width: 580px; margin-bottom: 44px; }
+    .hero h1 span {
+      color: var(--sky);
+    }
 
-    .befast-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 32px; }
+    .hero > p {
+      font-size: 17px;
+      color: rgba(255,255,255,.85);
+      max-width: 570px;
+      margin: 0 auto 38px;
+    }
+
+    .hero-stat-row {
+      display: flex;
+      justify-content: center;
+      gap: 45px;
+      flex-wrap: wrap;
+    }
+
+    .hero-stat-num {
+      display: block;
+      font-family: 'DM Serif Display', serif;
+      font-size: 34px;
+      color: var(--sky);
+    }
+
+    .hero-stat-label {
+      font-size: 12px;
+      color: rgba(255,255,255,.8);
+    }
+
+    section {
+      padding: 75px 24px;
+    }
+
+    section.alt {
+      background: var(--gray-100);
+    }
+
+    .section-inner {
+      max-width: var(--max);
+      margin: auto;
+    }
+
+    .section-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--blue-mid);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(27px, 4vw, 39px);
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .section-lead {
+      font-size: 16px;
+      color: var(--gray-500);
+      max-width: 650px;
+      margin-bottom: 38px;
+    }
+
+    .befast-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin-bottom: 30px;
+    }
+
     .befast-card {
-      background: var(--white); border: 2px solid var(--sky);
-      border-radius: 16px; padding: 30px 22px; text-align: center;
-      transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s;
-    }
-    .befast-card:hover { box-shadow: 0 10px 28px rgba(26,86,176,0.12); transform: translateY(-3px); border-color: var(--blue-mid); }
-    .befast-letter { font-family: 'DM Serif Display', serif; font-size: 56px; color: var(--blue); line-height: 1; margin-bottom: 8px; }
-    .befast-word { font-weight: 700; font-size: 15px; color: var(--navy); margin-bottom: 8px; }
-    .befast-desc { font-size: 13px; color: var(--gray-500); line-height: 1.6; }
-    .befast-callout {
-      background: var(--sky-light); border-left: 4px solid var(--blue);
-      border-radius: 10px; padding: 18px 22px;
-      font-size: 15px; color: var(--navy); font-weight: 600; line-height: 1.6;
-    }
-
-    .brain-steps { display: flex; flex-direction: column; gap: 18px; }
-    .brain-step {
-      display: flex; gap: 20px; align-items: flex-start;
-      background: var(--white); border: 1px solid var(--gray-200); border-radius: 14px; padding: 24px;
-    }
-    .brain-step-icon {
-      width: 44px; height: 44px; border-radius: 50%;
-      background: var(--sky-light); color: var(--blue);
-      font-weight: 700; font-size: 16px;
-      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      background: white;
       border: 2px solid var(--sky);
+      border-radius: 16px;
+      padding: 28px 20px;
+      text-align: center;
+      transition: transform .2s, box-shadow .2s;
     }
-    .brain-step h3 { font-size: 15px; font-weight: 700; margin-bottom: 6px; color: var(--navy); }
-    .brain-step p { font-size: 14px; color: var(--gray-500); line-height: 1.6; }
 
-    .types-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
-    .type-card { border-radius: 16px; padding: 30px 24px; background: var(--white); border: 2px solid var(--sky); }
+    .befast-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 28px rgba(26,86,176,.12);
+    }
+
+    .befast-letter {
+      font-family: 'DM Serif Display', serif;
+      font-size: 54px;
+      color: var(--blue);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .befast-word {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .befast-desc {
+      font-size: 13px;
+      color: var(--gray-500);
+    }
+
+    .befast-callout {
+      background: var(--sky-light);
+      border-left: 4px solid var(--blue);
+      border-radius: 10px;
+      padding: 20px 22px;
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .brain-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .brain-step {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      background: white;
+      border: 1px solid var(--gray-200);
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .brain-step-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--sky-light);
+      color: var(--blue);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brain-step h3,
+    .type-card h3,
+    .prev-card h3 {
+      color: var(--navy);
+      font-weight: 700;
+      margin-bottom: 7px;
+    }
+
+    .brain-step p,
+    .type-card p,
+    .prev-card p {
+      color: var(--gray-500);
+      font-size: 14px;
+    }
+
+    .types-grid,
+    .stats-grid,
+    .prevention-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .type-card {
+      border: 2px solid var(--sky);
+      border-radius: 16px;
+      padding: 27px 22px;
+      background: white;
+    }
+
     .type-tag {
-      display: inline-block; font-size: 11px; font-weight: 700;
-      letter-spacing: 0.08em; text-transform: uppercase;
-      padding: 4px 12px; border-radius: 20px; margin-bottom: 14px;
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 14px;
     }
-    .tag-navy { background: var(--navy); color: var(--white); }
-    .tag-blue { background: var(--blue); color: var(--white); }
-    .tag-sky { background: var(--sky-light); color: var(--blue); border: 1px solid var(--sky); }
-    .type-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 10px; color: var(--navy); }
-    .type-card p { font-size: 14px; color: var(--gray-500); line-height: 1.6; margin-bottom: 14px; }
-    .type-pct { font-family: 'DM Serif Display', serif; font-size: 30px; color: var(--blue); }
-    .type-pct-label { font-size: 12px; color: var(--gray-500); }
 
-    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-    .stat-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: 14px; padding: 28px 20px; text-align: center; }
-    .stat-num { font-family: 'DM Serif Display', serif; font-size: 40px; color: var(--blue); display: block; line-height: 1; margin-bottom: 10px; }
-    .stat-desc { font-size: 13px; color: var(--gray-500); line-height: 1.5; }
+    .tag-navy {
+      background: var(--navy);
+      color: white;
+    }
 
-    .prevention-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
-    .prev-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: 14px; padding: 26px; }
-    .prev-icon { font-size: 28px; margin-bottom: 12px; }
-    .prev-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 8px; color: var(--navy); }
-    .prev-card p { font-size: 13px; color: var(--gray-500); line-height: 1.6; }
+    .tag-blue {
+      background: var(--blue);
+      color: white;
+    }
 
-    footer { background: var(--navy); color: rgba(255,255,255,0.6); text-align: center; padding: 40px 24px; font-size: 13px; }
-    footer strong { color: var(--sky); }
+    .tag-sky {
+      background: var(--sky-light);
+      color: var(--blue);
+    }
+
+    .type-pct,
+    .stat-num {
+      display: block;
+      font-family: 'DM Serif Display', serif;
+      font-size: 35px;
+      color: var(--blue);
+      margin-top: 12px;
+    }
+
+    .type-pct-label {
+      font-size: 12px;
+      color: var(--gray-500);
+    }
+
+    .stat-card {
+      background: white;
+      border: 1px solid var(--gray-200);
+      border-radius: 14px;
+      padding: 25px 18px;
+      text-align: center;
+    }
+
+    .stat-num {
+      font-size: 38px;
+      margin: 0 0 10px;
+    }
+
+    .stat-desc {
+      font-size: 13px;
+      color: var(--gray-500);
+    }
+
+    .prev-card {
+      background: white;
+      border: 1px solid var(--gray-200);
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .prev-icon {
+      font-size: 27px;
+      margin-bottom: 10px;
+    }
+
+    .sources {
+      background: var(--gray-100);
+    }
+
+    .source-list {
+      padding-left: 22px;
+      color: var(--gray-500);
+    }
+
+    .source-list li {
+      margin-bottom: 14px;
+    }
+
+    .source-list a {
+      font-weight: 600;
+    }
+
+    .disclaimer {
+      background: var(--sky-light);
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 25px;
+      color: var(--navy);
+      font-size: 14px;
+    }
+
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,.75);
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 13px;
+    }
+
+    footer strong {
+      color: var(--sky);
+    }
+
+    @media (max-width: 650px) {
+      .nav-inner {
+        flex-direction: column;
+        justify-content: center;
+        padding: 12px 0;
+      }
+
+      .nav-links {
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .nav-links a {
+        font-size: 12px;
+      }
+
+      .hero {
+        padding: 65px 20px;
+      }
+
+      .hero-stat-row {
+        gap: 22px;
+      }
+
+      section {
+        padding: 55px 20px;
+      }
+
+      .brain-step {
+        padding: 18px;
+        gap: 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+      }
+    }
   </style>
 </head>
+
 <body>
 
-
-
-<div class="hero">
-  <span class="hero-eyebrow">Stroke Education · By Ayaan Patel</span>
-  <h1>Every second counts.<br><span>Know the signs.</span></h1>
-  <p>Strokes are largely preventable and treatable — but only when recognized fast. Learn the BE-FAST method and protect the people you love.</p>
-  <div class="hero-stat-row">
-    <div class="hero-stat"><span class="hero-stat-num">795K</span><span class="hero-stat-label">strokes per year in the US</span></div>
-    <div class="hero-stat"><span class="hero-stat-num">80%</span><span class="hero-stat-label">are preventable</span></div>
-    <div class="hero-stat"><span class="hero-stat-num">1.9M</span><span class="hero-stat-label">brain cells lost per minute</span></div>
+<nav aria-label="Main navigation">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#top">Neuro<span>Checklist</span></a>
+    <ul class="nav-links">
+      <li><a href="#befast">BE-FAST</a></li>
+      <li><a href="#brain">Brain Science</a></li>
+      <li><a href="#types">Stroke Types</a></li>
+      <li><a href="#stats">Statistics</a></li>
+      <li><a href="#prevention">Prevention</a></li>
+      <li><a href="#sources">Sources</a></li>
+    </ul>
   </div>
-</div>
+</nav>
+
+<main id="top">
+
+<header class="hero">
+  <span class="hero-eyebrow">Stroke Education · NeuroChecklist</span>
+
+  <h1>Every second counts.<br><span>Know the signs.</span></h1>
+
+  <p>
+    Learn how to recognize stroke warning signs using BE-FAST,
+    understand what happens inside the brain, and explore
+    stroke risk factors and prevention.
+  </p>
+
+  <div class="hero-stat-row">
+    <div>
+      <span class="hero-stat-num">795K+</span>
+      <span class="hero-stat-label">Strokes per year in the US</span>
+    </div>
+    <div>
+      <span class="hero-stat-num">87%</span>
+      <span class="hero-stat-label">Are ischemic strokes</span>
+    </div>
+    <div>
+      <span class="hero-stat-num">40 sec</span>
+      <span class="hero-stat-label">Between strokes in the US</span>
+    </div>
+  </div>
+</header>
 
 <section id="befast">
   <div class="section-inner">
     <p class="section-eyebrow">Recognize a Stroke</p>
     <h2 class="section-title">The BE-FAST Method</h2>
-    <p class="section-lead">BE-FAST is the most up-to-date method for identifying a stroke. It adds two critical early warning signs — Balance and Eyes — to the original FAST acronym.</p>
+
+    <p class="section-lead">
+      BE-FAST is a simple way to remember important stroke warning
+      signs. Recognizing even one sudden warning sign means
+      emergency help is needed.
+    </p>
+
     <div class="befast-grid">
-      <div class="befast-card"><div class="befast-letter">B</div><div class="befast-word">Balance</div><div class="befast-desc">Sudden loss of balance or coordination, dizziness, or difficulty walking that came on without warning.</div></div>
-      <div class="befast-card"><div class="befast-letter">E</div><div class="befast-word">Eyes</div><div class="befast-desc">Sudden vision changes in one or both eyes — blurred, double, or complete loss of vision.</div></div>
-      <div class="befast-card"><div class="befast-letter">F</div><div class="befast-word">Face Drooping</div><div class="befast-desc">Ask the person to smile. Is one side of their face drooping or numb? An uneven smile is a warning sign.</div></div>
-      <div class="befast-card"><div class="befast-letter">A</div><div class="befast-word">Arm Weakness</div><div class="befast-desc">Ask them to raise both arms. Does one drift downward or feel weak and numb?</div></div>
-      <div class="befast-card"><div class="befast-letter">S</div><div class="befast-word">Speech Difficulty</div><div class="befast-desc">Ask them to repeat a simple phrase. Is their speech slurred, strange, or impossible to understand?</div></div>
-      <div class="befast-card"><div class="befast-letter">T</div><div class="befast-word">Time to Call 911</div><div class="befast-desc">If you observe ANY of these signs, call emergency services immediately. Note the time symptoms started.</div></div>
+
+      <article class="befast-card">
+        <div class="befast-letter">B</div>
+        <div class="befast-word">Balance Loss</div>
+        <p class="befast-desc">
+          Sudden loss of balance or coordination, dizziness,
+          or difficulty walking.
+        </p>
+      </article>
+
+      <article class="befast-card">
+        <div class="befast-letter">E</div>
+        <div class="befast-word">Eye Changes</div>
+        <p class="befast-desc">
+          Sudden blurred vision, double vision, or loss
+          of vision in one or both eyes.
+        </p>
+      </article>
+
+      <article class="befast-card">
+        <div class="befast-letter">F</div>
+        <div class="befast-word">Face Drooping</div>
+        <p class="befast-desc">
+          One side of the face may droop or become numb.
+          A smile may appear uneven.
+        </p>
+      </article>
+
+      <article class="befast-card">
+        <div class="befast-letter">A</div>
+        <div class="befast-word">Arm Weakness</div>
+        <p class="befast-desc">
+          One arm may feel weak or numb, or drift downward
+          when both arms are raised.
+        </p>
+      </article>
+
+      <article class="befast-card">
+        <div class="befast-letter">S</div>
+        <div class="befast-word">Speech Difficulty</div>
+        <p class="befast-desc">
+          Speech may become slurred, confusing, or difficult
+          to understand.
+        </p>
+      </article>
+
+      <article class="befast-card">
+        <div class="befast-letter">T</div>
+        <div class="befast-word">Time to Call 911</div>
+        <p class="befast-desc">
+          Call 911 immediately if any warning signs appear.
+          Note when symptoms first began.
+        </p>
+      </article>
+
     </div>
-    <div class="befast-callout">⚡ Time is brain. For every minute a stroke goes untreated, roughly 1.9 million neurons die. The BE-FAST method catches up to 95% of strokes — acting on it immediately can save a life or prevent permanent disability.</div>
+
+    <div class="befast-callout">
+      IMPORTANT: Call 911 immediately if you suspect a stroke,
+      even if symptoms disappear. Do not wait to see if they return.
+    </div>
+
+    <p style="margin-top:20px;color:#4a6a8a;font-size:14px;">
+      Other sudden warning signs can include confusion, difficulty
+      understanding speech, one-sided numbness or weakness, and
+      a severe headache with no known cause.
+    </p>
   </div>
 </section>
 
 <section id="brain" class="alt">
   <div class="section-inner">
     <p class="section-eyebrow">Neuroscience</p>
-    <h2 class="section-title">What happens in the brain during a stroke</h2>
-    <p class="section-lead">A stroke is a neurological emergency. Understanding the biology explains why every second of treatment matters.</p>
+    <h2 class="section-title">What Happens in the Brain During a Stroke?</h2>
+
+    <p class="section-lead">
+      The brain depends on a constant supply of oxygen-rich blood.
+      A stroke interrupts that supply or causes bleeding,
+      potentially damaging brain tissue.
+    </p>
+
     <div class="brain-steps">
-      <div class="brain-step"><div class="brain-step-icon">1</div><div><h3>Blood supply is interrupted</h3><p>The brain relies on a constant supply of oxygen-rich blood. During a stroke, a blood vessel either becomes blocked by a clot (ischemic) or bursts (hemorrhagic), cutting off blood flow to a region of the brain.</p></div></div>
-      <div class="brain-step"><div class="brain-step-icon">2</div><div><h3>Neurons begin to die</h3><p>Without oxygen, neurons — the brain's nerve cells — begin dying within minutes. The core area loses cells rapidly, while a surrounding "penumbra" zone is at risk but may still be saved with fast treatment.</p></div></div>
-      <div class="brain-step"><div class="brain-step-icon">3</div><div><h3>Brain functions are disrupted</h3><p>Different areas of the brain control different functions. Depending on where the stroke occurs, it can affect movement, speech, vision, balance, memory, or personality. The left hemisphere controls the right side of the body, and vice versa.</p></div></div>
-      <div class="brain-step"><div class="brain-step-icon">4</div><div><h3>The damage cascade spreads</h3><p>As cells die, they release toxic chemicals that damage neighboring neurons — a process called excitotoxicity. Inflammation and swelling follow, which can compress brain tissue and worsen outcomes significantly.</p></div></div>
-      <div class="brain-step"><div class="brain-step-icon">5</div><div><h3>Treatment restores blood flow</h3><p>For ischemic strokes, a clot-dissolving drug called tPA can restore blood flow if given within 4.5 hours of symptom onset. The faster treatment begins, the more brain tissue — and function — can be saved.</p></div></div>
+
+      <article class="brain-step">
+        <div class="brain-step-icon">1</div>
+        <div>
+          <h3>Blood supply is interrupted</h3>
+          <p>
+            A blood vessel supplying the brain may become blocked
+            by a clot, or a blood vessel may rupture and bleed.
+          </p>
+        </div>
+      </article>
+
+      <article class="brain-step">
+        <div class="brain-step-icon">2</div>
+        <div>
+          <h3>Brain cells lose oxygen</h3>
+          <p>
+            Brain cells rely on blood to deliver oxygen and nutrients.
+            When blood flow is interrupted, cells may begin to die.
+          </p>
+        </div>
+      </article>
+
+      <article class="brain-step">
+        <div class="brain-step-icon">3</div>
+        <div>
+          <h3>Brain functions are disrupted</h3>
+          <p>
+            The effects depend on the area of the brain affected.
+            Movement, speech, vision, balance, memory, and other
+            functions may be affected.
+          </p>
+        </div>
+      </article>
+
+      <article class="brain-step">
+        <div class="brain-step-icon">4</div>
+        <div>
+          <h3>Brain tissue can become damaged</h3>
+          <p>
+            Without adequate blood flow, brain tissue can be injured.
+            Bleeding can also place pressure on surrounding tissue.
+          </p>
+        </div>
+      </article>
+
+      <article class="brain-step">
+        <div class="brain-step-icon">5</div>
+        <div>
+          <h3>Emergency treatment is critical</h3>
+          <p>
+            Medical professionals identify the stroke type and
+            determine appropriate treatment. Fast treatment can
+            reduce brain damage and improve outcomes.
+          </p>
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
@@ -183,12 +698,56 @@
 <section id="types">
   <div class="section-inner">
     <p class="section-eyebrow">Types of Stroke</p>
-    <h2 class="section-title">Not all strokes are the same</h2>
-    <p class="section-lead">There are three main types of stroke, each with different causes, risks, and treatments.</p>
+    <h2 class="section-title">Understanding Stroke Types</h2>
+
+    <p class="section-lead">
+      There are two main types of stroke. A transient ischemic
+      attack is a separate medical emergency that can serve
+      as a warning of a future stroke.
+    </p>
+
     <div class="types-grid">
-      <div class="type-card"><span class="type-tag tag-navy">Most Common</span><h3>Ischemic Stroke</h3><p>Caused by a blood clot blocking an artery supplying blood to the brain. The clot can form locally or travel from elsewhere in the body.</p><div class="type-pct">87%</div><div class="type-pct-label">of all strokes</div></div>
-      <div class="type-card"><span class="type-tag tag-blue">Most Severe</span><h3>Hemorrhagic Stroke</h3><p>A blood vessel in the brain ruptures and bleeds into surrounding tissue. Often caused by high blood pressure or a weakened vessel wall such as an aneurysm.</p><div class="type-pct">13%</div><div class="type-pct-label">of all strokes</div></div>
-      <div class="type-card"><span class="type-tag tag-sky">Warning Sign</span><h3>TIA (Mini-Stroke)</h3><p>Produces temporary stroke-like symptoms that resolve within 24 hours. It's a serious warning — never ignore it.</p><div class="type-pct">1 in 3</div><div class="type-pct-label">TIA patients have a full stroke within a year</div></div>
+
+      <article class="type-card">
+        <span class="type-tag tag-navy">Most Common</span>
+        <h3>Ischemic Stroke</h3>
+        <p>
+          Occurs when a blood clot or other blockage prevents
+          blood from reaching part of the brain.
+        </p>
+        <div class="type-pct">87%</div>
+        <div class="type-pct-label">
+          Approximate share of all strokes
+        </div>
+      </article>
+
+      <article class="type-card">
+        <span class="type-tag tag-blue">Bleeding</span>
+        <h3>Hemorrhagic Stroke</h3>
+        <p>
+          Occurs when a blood vessel in or around the brain
+          ruptures and causes bleeding.
+        </p>
+        <div class="type-pct">13%</div>
+        <div class="type-pct-label">
+          Approximate share of all strokes
+        </div>
+      </article>
+
+      <article class="type-card">
+        <span class="type-tag tag-sky">Warning Event</span>
+        <h3>Transient Ischemic Attack (TIA)</h3>
+        <p>
+          A temporary interruption of blood flow to the brain.
+          Symptoms may disappear, but a TIA requires immediate
+          medical evaluation because it can signal a future stroke.
+        </p>
+        <div class="type-pct">TIA</div>
+        <div class="type-pct-label">
+          A medical emergency, not a third stroke type
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
@@ -196,39 +755,210 @@
 <section id="stats" class="alt">
   <div class="section-inner">
     <p class="section-eyebrow">By the Numbers</p>
-    <h2 class="section-title">The scale of stroke in America</h2>
-    <p class="section-lead">Stroke is more common — and more preventable — than most people realize.</p>
+    <h2 class="section-title">Stroke Statistics in America</h2>
+
+    <p class="section-lead">
+      Stroke affects hundreds of thousands of people in the
+      United States every year.
+    </p>
+
     <div class="stats-grid">
-      <div class="stat-card"><span class="stat-num">795K</span><span class="stat-desc">Americans experience a stroke every year</span></div>
-      <div class="stat-card"><span class="stat-num">#5</span><span class="stat-desc">Leading cause of death in the United States</span></div>
-      <div class="stat-card"><span class="stat-num">1 in 4</span><span class="stat-desc">Stroke survivors will have another stroke in their lifetime</span></div>
-      <div class="stat-card"><span class="stat-num">80%</span><span class="stat-desc">Of strokes are preventable through lifestyle changes</span></div>
-      <div class="stat-card"><span class="stat-num">4.5 hrs</span><span class="stat-desc">Window for tPA clot-busting treatment after symptoms begin</span></div>
-      <div class="stat-card"><span class="stat-num">$56B</span><span class="stat-desc">Annual cost of stroke in healthcare and lost productivity</span></div>
+
+      <article class="stat-card">
+        <span class="stat-num">795K+</span>
+        <p class="stat-desc">
+          People in the US experience a stroke each year.
+        </p>
+      </article>
+
+      <article class="stat-card">
+        <span class="stat-num">87%</span>
+        <p class="stat-desc">
+          Of strokes are ischemic strokes.
+        </p>
+      </article>
+
+      <article class="stat-card">
+        <span class="stat-num">1 in 4</span>
+        <p class="stat-desc">
+          Strokes occur in people who have had a previous stroke.
+        </p>
+      </article>
+
+      <article class="stat-card">
+        <span class="stat-num">40 sec</span>
+        <p class="stat-desc">
+          Approximately how often someone in the US has a stroke.
+        </p>
+      </article>
+
     </div>
+
+    <p style="font-size:12px;color:#4a6a8a;margin-top:20px;">
+      These figures are based on CDC published US estimates.
+      Statistics may change as new data becomes available.
+      See the sources below.
+    </p>
   </div>
 </section>
 
 <section id="prevention">
   <div class="section-inner">
-    <p class="section-eyebrow">Prevention</p>
-    <h2 class="section-title">How to lower your stroke risk</h2>
-    <p class="section-lead">Most strokes are preventable. These lifestyle habits make a significant difference in long-term brain health.</p>
+    <p class="section-eyebrow">Prevention and Brain Health</p>
+    <h2 class="section-title">Understanding Stroke Risk</h2>
+
+    <p class="section-lead">
+      Several medical conditions and lifestyle factors can
+      increase stroke risk. Understanding these factors can
+      help people make informed decisions with their healthcare
+      professionals.
+    </p>
+
     <div class="prevention-grid">
-      <div class="prev-card"><div class="prev-icon">🩺</div><h3>Control blood pressure</h3><p>High blood pressure is the single biggest risk factor for stroke. Get it checked regularly and keep it below 120/80.</p></div>
-      <div class="prev-card"><div class="prev-icon">🥗</div><h3>Eat a brain-healthy diet</h3><p>A diet rich in vegetables, fruits, whole grains, and lean protein reduces inflammation and supports healthy blood vessels.</p></div>
-      <div class="prev-card"><div class="prev-icon">🏃</div><h3>Exercise regularly</h3><p>At least 150 minutes of moderate activity per week lowers blood pressure, reduces cholesterol, and improves cardiovascular health.</p></div>
-      <div class="prev-card"><div class="prev-icon">🚭</div><h3>Don't smoke</h3><p>Smoking doubles stroke risk by damaging blood vessel walls and increasing clot formation. Quitting reduces risk almost immediately.</p></div>
-      <div class="prev-card"><div class="prev-icon">💤</div><h3>Sleep well</h3><p>Poor sleep and sleep apnea are linked to higher stroke risk. Aim for 7–9 hours of quality sleep each night.</p></div>
-      <div class="prev-card"><div class="prev-icon">🧠</div><h3>Manage stress</h3><p>Chronic stress raises blood pressure and promotes inflammation. Mindfulness, exercise, and social connection all help reduce risk.</p></div>
+
+      <article class="prev-card">
+        <div class="prev-icon">🩺</div>
+        <h3>Blood Pressure</h3>
+        <p>
+          High blood pressure is a leading cause of stroke.
+          Regular medical checkups can help identify and manage it.
+        </p>
+      </article>
+
+      <article class="prev-card">
+        <div class="prev-icon">🥗</div>
+        <h3>Healthy Nutrition</h3>
+        <p>
+          A balanced eating pattern with fruits, vegetables,
+          whole grains, and other nutritious foods supports
+          cardiovascular health.
+        </p>
+      </article>
+
+      <article class="prev-card">
+        <div class="prev-icon">🏃</div>
+        <h3>Physical Activity</h3>
+        <p>
+          Regular physical activity supports heart health
+          and can help manage several stroke risk factors.
+        </p>
+      </article>
+
+      <article class="prev-card">
+        <div class="prev-icon">🚭</div>
+        <h3>Avoid Tobacco</h3>
+        <p>
+          Tobacco use increases stroke risk and can damage
+          blood vessels.
+        </p>
+      </article>
+
+      <article class="prev-card">
+        <div class="prev-icon">💤</div>
+        <h3>Sleep Health</h3>
+        <p>
+          Sleep disorders and poor sleep health can be associated
+          with cardiovascular risk. Discuss concerns with a
+          healthcare professional.
+        </p>
+      </article>
+
+      <article class="prev-card">
+        <div class="prev-icon">❤️</div>
+        <h3>Manage Health Conditions</h3>
+        <p>
+          Managing conditions such as diabetes, high cholesterol,
+          and atrial fibrillation can help reduce stroke risk.
+        </p>
+      </article>
+
+    </div>
+
+    <div class="disclaimer">
+      The CDC reports that up to 4 in 5 strokes may be preventable.
+      Prevention depends on individual risk factors and appropriate
+      medical care. No lifestyle change guarantees that a stroke
+      will not occur.
     </div>
   </div>
 </section>
 
+<section id="sources" class="sources">
+  <div class="section-inner">
+    <p class="section-eyebrow">Research and References</p>
+    <h2 class="section-title">Medical Sources</h2>
 
+    <p class="section-lead">
+      NeuroChecklist is an educational project. Medical
+      information should be supported by reputable organizations
+      and reviewed as new evidence becomes available.
+    </p>
+
+    <ul class="source-list">
+      <li>
+        <a href="https://www.cdc.gov/stroke/data-research/facts-stats/"
+           target="_blank" rel="noopener noreferrer">
+          Centers for Disease Control and Prevention – Stroke Facts
+        </a>
+        <p>US stroke statistics and general stroke information.</p>
+      </li>
+
+      <li>
+        <a href="https://www.stroke.org/en/about-stroke/stroke-symptoms"
+           target="_blank" rel="noopener noreferrer">
+          American Stroke Association – Stroke Symptoms
+        </a>
+        <p>BE-FAST warning signs and emergency response guidance.</p>
+      </li>
+
+      <li>
+        <a href="https://www.cdc.gov/stroke/risk-factors/"
+           target="_blank" rel="noopener noreferrer">
+          CDC – Risk Factors for Stroke
+        </a>
+        <p>Medical conditions and behaviors associated with stroke risk.</p>
+      </li>
+
+      <li>
+        <a href="https://www.cdc.gov/stroke/prevention/"
+           target="_blank" rel="noopener noreferrer">
+          CDC – Preventing Stroke
+        </a>
+        <p>Evidence-based information about stroke prevention.</p>
+      </li>
+
+      <li>
+        <a href="https://www.stroke.org/en/about-stroke/types-of-stroke/tia-transient-ischemic-attack"
+           target="_blank" rel="noopener noreferrer">
+          American Stroke Association – Transient Ischemic Attack
+        </a>
+        <p>Information about TIAs and why they require urgent evaluation.</p>
+      </li>
+    </ul>
+
+    <div class="disclaimer">
+      <strong>Educational disclaimer:</strong>
+      This website is intended for general educational purposes.
+      It does not provide medical diagnoses, personalized treatment
+      recommendations, or emergency medical services. If you suspect
+      a stroke, call 911 immediately. Do not delay emergency care
+      to read this website.
+    </div>
+  </div>
+</section>
+
+</main>
 
 <footer>
-  <p>Created by <strong>Ayaan Patel</strong> &nbsp;·&nbsp; Stroke Awareness Education</p>
-  <p style="margin-top: 8px;">Information sourced from the American Stroke Association and the CDC.</p>
-  <p style="margin-top: 6px; font-size: 12px; opacity: 0.5;">This site is for educational purposes only. Always call 911 in a medical emergency.</p>
+  <p>Created by <strong>Ayaan Patel</strong></p>
+  <p>NeuroChecklist · Stroke Awareness Education</p>
+  <p style="margin-top:10px;">
+    Information reviewed against CDC and American Stroke Association resources.
+  </p>
+  <p style="margin-top:8px;">
+    Educational purposes only. Always call 911 in a medical emergency.
+  </p>
 </footer>
+
+</body>
+</html>
